@@ -135,287 +135,273 @@
   {
     "codigo": "432",
     "produto": "ESMALTE 750ML AZUL FRANCA !",
-    "marca": "",
+    "marca": "IQUINE-TINTAS TOP",
     "embalagem": "750 ml",
     "rendimento": ""
   },
   {
     "codigo": "1004",
     "produto": "ESMALTE 750ML CINZA MEDIO !",
-    "marca": "",
+    "marca": "IQUINE-TINTAS TOP",
     "embalagem": "750 ml",
     "rendimento": ""
   },
   {
     "codigo": "2740",
     "produto": "ESMALTE 750ML GELO",
-    "marca": "",
+    "marca": "IQUINE-SOLVBRAX",
     "embalagem": "750 ml",
     "rendimento": ""
   },
   {
     "codigo": "2599",
     "produto": "ESMALTE 750ML MARROM !",
-    "marca": "",
+    "marca": "EXTRALUZ-TINTAS TOP",
     "embalagem": "750 ml",
     "rendimento": ""
   },
   {
     "codigo": "2199",
     "produto": "ESMALTE 900ML ALUMINIO METALICO",
-    "marca": "",
+    "marca": "TOP-EUCATEX",
     "embalagem": "900 ml",
     "rendimento": ""
   },
   {
     "codigo": "2377",
     "produto": "ESMALTE 900ML AMARELO",
-    "marca": "",
+    "marca": "EXTRACRILL-SOLVBRAX",
     "embalagem": "900 ml",
     "rendimento": ""
   },
   {
     "codigo": "1187",
     "produto": "ESMALTE 900ML BRANCO ACETINADO *%",
-    "marca": "",
+    "marca": "SOLVBRAX",
     "embalagem": "900 ml",
     "rendimento": ""
   },
   {
     "codigo": "137",
     "produto": "ESMALTE 900ML BRANCO BRILHO",
-    "marca": "",
+    "marca": "EXTRACRILL-SOLVBRAX",
     "embalagem": "900 ml",
     "rendimento": ""
   },
   {
     "codigo": "2200",
     "produto": "ESMALTE 900ML BRANCO FOSCO",
-    "marca": "",
+    "marca": "LAMPIDADO-EXTRACRIL",
     "embalagem": "900 ml",
     "rendimento": ""
   },
   {
     "codigo": "2739",
     "produto": "ESMALTE 900ML CINZA ESCURO",
-    "marca": "",
+    "marca": "SOLVBRAX-EUCATEX",
     "embalagem": "900 ml",
     "rendimento": ""
   },
   {
     "codigo": "2730",
     "produto": "ESMALTE 900ML CINZA PLATINA",
-    "marca": "",
+    "marca": "EXTRACRILL-SOLVBRAX",
     "embalagem": "900 ml",
     "rendimento": ""
   },
   {
     "codigo": "138",
     "produto": "ESMALTE 900ML PRETO BRILHO *",
-    "marca": "",
+    "marca": "EXTRACRILL-SOLVBRAX",
     "embalagem": "900 ml",
     "rendimento": ""
   },
   {
     "codigo": "2495",
     "produto": "ESMALTE 900ML PRETO FOSCO",
-    "marca": "",
+    "marca": "LAPIDADO-EXTRACRILL",
     "embalagem": "900 ml",
     "rendimento": ""
   },
   {
     "codigo": "2306",
     "produto": "ESMALTE 900ML VERDE FOLHA !",
-    "marca": "",
+    "marca": "RESICOLOR-SOLVBRAX",
     "embalagem": "900 ml",
     "rendimento": ""
   },
   {
     "codigo": "433",
     "produto": "ESMALTE 900ML VERMELHO",
-    "marca": "",
+    "marca": "EXTRACRIL-SOLVBRAX",
     "embalagem": "900 ml",
     "rendimento": ""
   },
   {
     "codigo": "4012",
     "produto": "ESMALTE AGUA 225ML BR BRILHO",
-    "marca": "",
+    "marca": "EXTRACRILL",
     "embalagem": "225 ml",
     "rendimento": ""
   },
   {
     "codigo": "2004",
     "produto": "ESMALTE AGUA 225ML BR FOSCO",
-    "marca": "",
+    "marca": "EXTRACRILL",
     "embalagem": "225 ml",
     "rendimento": ""
   },
   {
     "codigo": "5053",
     "produto": "ESMALTE AGUA 3000ML PLATINA [SOB ENCOMENDA]",
-    "marca": "",
+    "marca": "LUX",
     "embalagem": "3000 ml",
     "rendimento": ""
   },
   {
     "codigo": "1475",
     "produto": "ESMALTE AGUA 3600ML BR BRILHO",
-    "marca": "",
+    "marca": "EXTRACRILL-LEO LAC",
     "embalagem": "3600 ml",
     "rendimento": ""
   },
   {
     "codigo": "4002",
     "produto": "ESMALTE AGUA 3600ML BR FOSCO",
-    "marca": "",
+    "marca": "LAPIDADO-EXTRACRILL",
     "embalagem": "3600 ml",
     "rendimento": ""
   },
   {
     "codigo": "4428",
     "produto": "ESMALTE AGUA 3600ML PT BRILHO #V#PROMO#V#",
-    "marca": "",
+    "marca": "EXTRACRILL-LEO LAC",
     "embalagem": "3600 ml",
     "rendimento": ""
   },
   {
     "codigo": "4398",
     "produto": "ESMALTE AGUA 3600ML PT FOSCO",
-    "marca": "",
+    "marca": "LAPIDADO-EXTRACRILL",
     "embalagem": "3600 ml",
     "rendimento": ""
   },
   {
     "codigo": "5052",
     "produto": "ESMALTE AGUA 750ML PLATINA",
-    "marca": "",
+    "marca": "LUX",
     "embalagem": "750 ml",
     "rendimento": ""
   },
   {
     "codigo": "1682",
     "produto": "ESMALTE AGUA 900ML BR BRILHO",
-    "marca": "",
+    "marca": "LEO LAC-ELLUS",
     "embalagem": "900 ml",
     "rendimento": ""
   },
   {
     "codigo": "2266",
     "produto": "ESMALTE AGUA 900ML BR FOSCO",
-    "marca": "",
+    "marca": "LEO LAC",
     "embalagem": "900 ml",
     "rendimento": ""
   },
   {
     "codigo": "1829",
     "produto": "ESMALTE AGUA 900ML PT BRILHO",
-    "marca": "",
+    "marca": "LEO LAC",
     "embalagem": "900 ml",
     "rendimento": ""
   },
   {
     "codigo": "4473",
     "produto": "ESMALTE AGUA 900ML PT FOSCO",
-    "marca": "",
+    "marca": "LEO LAC",
     "embalagem": "900 ml",
     "rendimento": ""
   },
   {
     "codigo": "4207",
     "produto": "ESMALTE FERROBRAX 3,6L BRANCO [SIMILA FERROLACK]*%",
-    "marca": "Ferrobrax",
+    "marca": "SOLVRAX",
     "embalagem": "3,6 L",
     "rendimento": ""
   },
   {
     "codigo": "3434",
     "produto": "ESMALTE FERROBRAX 3,6L PRETO [SIMILA FERROLACK]",
-    "marca": "Ferrobrax",
+    "marca": "SOLVBRAX",
     "embalagem": "3,6 L",
     "rendimento": ""
   },
   {
     "codigo": "3018",
     "produto": "ESMALTE FERROBRAX 900ML BR [SIMILA FERROLACK]",
-    "marca": "Ferrobrax",
+    "marca": "SOLVBRAX",
     "embalagem": "900 ml",
     "rendimento": ""
   },
   {
     "codigo": "3017",
     "produto": "ESMALTE FERROBRAX 900ML PT [SIMILA FERROLACK]",
-    "marca": "Ferrobrax",
+    "marca": "SOLVBRAX",
     "embalagem": "900 ml",
-    "rendimento": ""
-  },
-  {
-    "codigo": "4792",
-    "produto": "ESPALHADOR FOGAO ESMALTEC 6,5CM [PQ] *%",
-    "marca": "",
-    "embalagem": "",
-    "rendimento": ""
-  },
-  {
-    "codigo": "4793",
-    "produto": "ESPALHADOR FOGAO ESMALTEC 7,5CM [GD] *%",
-    "marca": "",
-    "embalagem": "",
     "rendimento": ""
   },
   {
     "codigo": "699",
     "produto": "FUNDO GALVANIZADO 900ML [SIMILAR AO GALVITE]",
-    "marca": "",
+    "marca": "EXTRACRILL-SOLVBRAX",
     "embalagem": "900 ml",
     "rendimento": ""
   },
   {
     "codigo": "4955",
     "produto": "FUNDO PREPARADOR 15L",
-    "marca": "",
+    "marca": "LEO LAC-KOLIMAR",
     "embalagem": "15 L",
     "rendimento": ""
   },
   {
     "codigo": "2237",
     "produto": "FUNDO PREPARADOR 3,6L !!!",
-    "marca": "",
+    "marca": "KOLIMAR",
     "embalagem": "3,6 L",
     "rendimento": ""
   },
   {
     "codigo": "5054",
     "produto": "FUNDO PREPARADOR 900ML",
-    "marca": "",
+    "marca": "EXTRACRILL",
     "embalagem": "900 ml",
     "rendimento": ""
   },
   {
     "codigo": "1069",
     "produto": "IMPERMEABILIZANTE ACQUAFORT 3,6L [INCOLOR]",
-    "marca": "Acquafort",
+    "marca": "CORAL",
     "embalagem": "3,6 L",
     "rendimento": ""
   },
   {
     "codigo": "2526",
     "produto": "MANTA LIQUIDA 2ª LINHA 18KG PT NEOSIN [SOB ENCOME]",
-    "marca": "Neosin",
+    "marca": "NEOSIN",
     "embalagem": "18 kg",
     "rendimento": ""
   },
   {
     "codigo": "1642",
     "produto": "MANTA LIQUIDA 2ª LINHA 3,5L [PRETA] NEOSIN",
-    "marca": "Neosin",
+    "marca": "NEOSIN",
     "embalagem": "3,5 L",
     "rendimento": ""
   },
   {
     "codigo": "2728",
     "produto": "MANTA LIQUIDA CORAL MACTRA 18KG",
-    "marca": "Coral Mactra",
+    "marca": "CORAL",
     "embalagem": "18 kg",
     "rendimento": "",
     "referencia_fabricante": "https://www.coral.com.br/pt/produtos/mactra-borracha-l%C3%ADquida/cccId_1198736"
@@ -423,7 +409,7 @@
   {
     "codigo": "2395",
     "produto": "MANTA LIQUIDA QUARTZOLIT 18KG",
-    "marca": "Quartzolit",
+    "marca": "QUARTZOLIT",
     "embalagem": "18 kg",
     "rendimento": "",
     "referencia_fabricante": "https://www.quartzolit.weber/impermeabilizantes-quartzolit/impermeabilizantes-para-lajes-e-telhados/impermeabilizante-manta-liquida-branca-quartzolit"
@@ -431,7 +417,7 @@
   {
     "codigo": "3488",
     "produto": "MANTA LIQUIDA QUARTZOLIT 4,5KG *%",
-    "marca": "Quartzolit",
+    "marca": "QUARTZOLIT",
     "embalagem": "4,5 kg",
     "rendimento": "",
     "referencia_fabricante": "https://www.quartzolit.weber/impermeabilizantes-quartzolit/impermeabilizantes-para-lajes-e-telhados/impermeabilizante-manta-liquida-branca-quartzolit"
@@ -439,203 +425,168 @@
   {
     "codigo": "3399",
     "produto": "MANTA LIQUIDA TECRYL 12Kg",
-    "marca": "Tecryl",
+    "marca": "TECRYL",
     "embalagem": "12 kg",
     "rendimento": ""
   },
   {
     "codigo": "1372",
     "produto": "MANTA LIQUIDA TECRYL 4Kg",
-    "marca": "Tecryl",
+    "marca": "TECRYL",
     "embalagem": "4 kg",
     "rendimento": ""
   },
   {
     "codigo": "3496",
     "produto": "MANTA LIQUIDA TOP/TEXTURARIO 3,6L [BR]",
-    "marca": "Top/Texturario",
+    "marca": "TEXTURA RIO",
     "embalagem": "3,6 L",
     "rendimento": ""
   },
   {
     "codigo": "3880",
     "produto": "MANTA LIQUIDA TRBRAX 18Kg [BR]",
-    "marca": "Trbrax",
+    "marca": "TRBRAX-TEXTURA RIO",
     "embalagem": "18 kg",
     "rendimento": ""
   },
   {
     "codigo": "4441",
     "produto": "MANTA LIQUIDA VIAPOL 18Kg [BR]",
-    "marca": "Viapol",
+    "marca": "VIAPOL",
     "embalagem": "18 kg",
     "rendimento": ""
   },
   {
     "codigo": "3362",
     "produto": "MANTA LIQUIDA VIAPOL 3,6Kg [BR]",
-    "marca": "Viapol",
+    "marca": "VIAPOL",
     "embalagem": "3,6 kg",
     "rendimento": ""
   },
   {
     "codigo": "1561",
     "produto": "MASSA CORRIDA ACRILICA [ BALDE 3,6L ]",
-    "marca": "",
+    "marca": "SARELLY-TEXTURA RIO",
     "embalagem": "3,6 L",
     "rendimento": ""
   },
   {
     "codigo": "3086",
     "produto": "MASSA CORRIDA ACRILICA [ POTE 900ML ]",
-    "marca": "",
+    "marca": "IGUAÇU-SARELLY",
     "embalagem": "900 ml",
     "rendimento": ""
   },
   {
     "codigo": "918",
     "produto": "MASSA CORRIDA ACRILICA [BARRICA 20Kg]",
-    "marca": "",
+    "marca": "CASA LINDA-SARELLY",
     "embalagem": "20 kg",
     "rendimento": ""
   },
   {
     "codigo": "1149",
     "produto": "MASSA CORRIDA PVA [ BALDE 3,6L ]",
-    "marca": "",
+    "marca": "CASA LINDA-SARELLY",
     "embalagem": "3,6 L",
     "rendimento": ""
   },
   {
     "codigo": "1046",
     "produto": "MASSA CORRIDA PVA [ POTE 1,5Kg ]",
-    "marca": "",
+    "marca": "IGUAÇU-TOP",
     "embalagem": "1,5 kg",
     "rendimento": ""
   },
   {
     "codigo": "2943",
     "produto": "MASSA CORRIDA PVA [BARRICA 20Kg] IMPERIO/SARELLY*%",
-    "marca": "Sarely",
+    "marca": "SARELLY",
     "embalagem": "20 kg",
     "rendimento": ""
   },
   {
     "codigo": "4430",
     "produto": "MASSA DRYWALL 06KG *%",
-    "marca": "",
+    "marca": "TEXTURA RIO",
     "embalagem": "06 kg",
     "rendimento": ""
   },
   {
     "codigo": "4429",
     "produto": "MASSA DRYWALL 15KG",
-    "marca": "",
+    "marca": "TEXTURA RIO",
     "embalagem": "15 kg",
     "rendimento": ""
   },
   {
     "codigo": "1195",
     "produto": "MASSA PRONTA 20kg *%",
-    "marca": "",
+    "marca": "RIO MIX",
     "embalagem": "20 kg",
-    "rendimento": ""
-  },
-  {
-    "codigo": "3376",
-    "produto": "PORTA MAD. ALGELIM 60CM P/VERNIZ *%",
-    "marca": "",
-    "embalagem": "",
-    "rendimento": ""
-  },
-  {
-    "codigo": "3765",
-    "produto": "PORTA MAD. ALGELIM 70CM P/VERNIZ *%",
-    "marca": "",
-    "embalagem": "",
-    "rendimento": ""
-  },
-  {
-    "codigo": "3766",
-    "produto": "PORTA MAD. ALGELIM 80CM P/VERNIZ *%",
-    "marca": "",
-    "embalagem": "",
-    "rendimento": ""
-  },
-  {
-    "codigo": "5038",
-    "produto": "PORTA MAD. ANGELIM 90CM P/VERNIZ [SOB ENCOMENDA]*%",
-    "marca": "",
-    "embalagem": "",
     "rendimento": ""
   },
   {
     "codigo": "1316",
     "produto": "RESINA AGUA CERAM. TELHA 3,6L *%",
-    "marca": "",
+    "marca": "LEO LAC-RESICOLOR",
     "embalagem": "3,6 L",
     "rendimento": ""
   },
   {
     "codigo": "4427",
     "produto": "RESINA AGUA CERAM. TELHA 900L",
-    "marca": "",
+    "marca": "EXTRACRILL-HYDRONORTH",
     "embalagem": "",
     "rendimento": ""
   },
   {
     "codigo": "2029",
     "produto": "RESINA AGUA INCOLOR 3,6L *",
-    "marca": "",
+    "marca": "EXTRACRILL-LEO LAC",
     "embalagem": "3,6 L",
     "rendimento": ""
   },
   {
     "codigo": "4712",
     "produto": "RESINA AGUA INCOLOR 900L",
-    "marca": "",
+    "marca": "EXTRACRILL-EUCATEX",
     "embalagem": "",
     "rendimento": ""
   },
   {
     "codigo": "1273",
     "produto": "RESINA SOLV. INCOLOR 900ML *% #V#PROMO#V#",
-    "marca": "",
+    "marca": "UNIVERSO-EUCATEX",
     "embalagem": "900 ml",
     "rendimento": ""
   },
   {
     "codigo": "2969",
     "produto": "SELA TRINCA E CALHAS 1KG [TECRYL/CORAL MACTRA]",
-    "marca": "Tecryl",
+    "marca": "TECRYL-MACTRA",
     "embalagem": "1 kg",
     "rendimento": ""
   },
   {
     "codigo": "1825",
     "produto": "SELA TRINCA E CALHAS 500g [TECRYL]",
-    "marca": "Tecryl",
+    "marca": "TECRYL",
     "embalagem": "500 g",
-    "rendimento": ""
-  },
-  {
-    "codigo": "2190",
-    "produto": "SELA TRINCA P/ PISTOLA 440G",
-    "marca": "",
-    "embalagem": "440 g",
     "rendimento": ""
   },
   {
     "codigo": "1842",
     "produto": "SELADORA MADEIRA 900ML",
-    "marca": "",
+    "marca": "EXTRACRILL-EUCATEX",
     "embalagem": "900 ml",
     "rendimento": ""
   },
   {
     "codigo": "4028",
     "produto": "SELADORA PAREDE 14L [BARRICA]",
-    "marca": "",
+    "marca": "CASA LINDA-SARELLY",
     "embalagem": "14 L",
     "rendimento": ""
   },
@@ -649,224 +600,217 @@
   {
     "codigo": "4186",
     "produto": "SELADORA PAREDE 900ML",
-    "marca": "",
+    "marca": "IGUAÇU",
     "embalagem": "900 ml",
     "rendimento": ""
   },
   {
     "codigo": "4616",
     "produto": "TEXTURA CIMENTO QUEIMADO 5KG [ELEFANTE]",
-    "marca": "",
+    "marca": "TEXTURA RIO",
     "embalagem": "5 kg",
     "rendimento": ""
   },
   {
     "codigo": "2562",
     "produto": "TEXTURA GRAFIATO RUSTICA M10 BRANCO 20KG",
-    "marca": "",
+    "marca": "CASA LINDA-SARELLY",
     "embalagem": "20 kg",
     "rendimento": ""
   },
   {
     "codigo": "3513",
     "produto": "TEXTURA ROLO DESIGN BRANCA 20KG",
-    "marca": "",
+    "marca": "CASA LINDA-SARELLY",
     "embalagem": "20 kg",
     "rendimento": ""
   },
   {
     "codigo": "4020",
     "produto": "TINTA ACRIL. 15L [BALDE] ESSENCIAL BRANCO [GLASU]",
-    "marca": "Glasu",
+    "marca": "GLASU",
     "embalagem": "15 L",
     "rendimento": ""
   },
   {
     "codigo": "4956",
     "produto": "TINTA ACRIL. 15L [BALDE] STAND. BR [CORAL +RESIST]",
-    "marca": "Coral",
+    "marca": "CORAL",
     "embalagem": "15 L",
     "rendimento": ""
   },
   {
     "codigo": "4906",
     "produto": "TINTA ACRIL. 15L [BALDE] STAND. BR [CORAL RENDE M]",
-    "marca": "Coral",
+    "marca": "CORAL",
     "embalagem": "15 L",
-    "rendimento": ""
-  },
-  {
-    "codigo": "3825",
-    "produto": "TINTA ACRIL. 16L [BALDE] ECON. BRANCA [TEXTRIO] *%",
-    "marca": "Textrio",
-    "embalagem": "16 L",
     "rendimento": ""
   },
   {
     "codigo": "691",
     "produto": "TINTA ACRIL. 16L [BALDE] VINIL BR [CASA/SARELY]",
-    "marca": "Sarely",
+    "marca": "CASA LINDA-SARELLY",
     "embalagem": "16 L",
     "rendimento": ""
   },
   {
     "codigo": "4978",
     "produto": "TINTA ACRIL. 16L [LATA] PREMIUM RENOVA [SOB ENCOM.",
-    "marca": "",
+    "marca": "CORAL",
     "embalagem": "16 L",
     "rendimento": ""
   },
   {
     "codigo": "4315",
     "produto": "TINTA ACRIL. 18L [LATA] ECON. ALGODAO EGIPCIO",
-    "marca": "",
+    "marca": "EXTRACRILL",
     "embalagem": "18 L",
     "rendimento": ""
   },
   {
     "codigo": "879",
     "produto": "TINTA ACRIL. 18L [LATA] ECON. AREIA",
-    "marca": "",
+    "marca": "EXTRACRILL",
     "embalagem": "18 L",
     "rendimento": ""
   },
   {
     "codigo": "949",
     "produto": "TINTA ACRIL. 18L [LATA] ECON. BRANCO NEVE",
-    "marca": "",
+    "marca": "EXTRACRILL",
     "embalagem": "18 L",
     "rendimento": ""
   },
   {
     "codigo": "4581",
     "produto": "TINTA ACRIL. 18L [LATA] ECON. CAMURCA",
-    "marca": "",
+    "marca": "EXTRACRILL",
     "embalagem": "18 L",
     "rendimento": ""
   },
   {
     "codigo": "1296",
     "produto": "TINTA ACRIL. 18L [LATA] ECON. CANARIO",
-    "marca": "",
+    "marca": "EXTRACRILL",
     "embalagem": "18 L",
     "rendimento": ""
   },
   {
     "codigo": "4960",
     "produto": "TINTA ACRIL. 18L [LATA] ECON. CEU",
-    "marca": "",
+    "marca": "EXTRACRILL",
     "embalagem": "18 L",
     "rendimento": ""
   },
   {
     "codigo": "3106",
     "produto": "TINTA ACRIL. 18L [LATA] ECON. CINZA MED [LEOLAC]*%",
-    "marca": "Leolac",
+    "marca": "LEOLAC",
     "embalagem": "18 L",
     "rendimento": ""
   },
   {
     "codigo": "3905",
     "produto": "TINTA ACRIL. 18L [LATA] ECON. CROMIO [LEOLAC]",
-    "marca": "Leolac",
+    "marca": "EXTRACRILL-LEOLAC",
     "embalagem": "18 L",
     "rendimento": ""
   },
   {
     "codigo": "4658",
     "produto": "TINTA ACRIL. 18L [LATA] ECON. ELEFANTE",
-    "marca": "",
+    "marca": "EXTRACRILL-LEO LAC",
     "embalagem": "18 L",
     "rendimento": ""
   },
   {
     "codigo": "4120",
     "produto": "TINTA ACRIL. 18L [LATA] ECON. GELO",
-    "marca": "",
+    "marca": "EXTRACRILL",
     "embalagem": "18 L",
     "rendimento": ""
   },
   {
     "codigo": "4991",
     "produto": "TINTA ACRIL. 18L [LATA] ECON. KIWI",
-    "marca": "",
+    "marca": "EXTRACRILL",
     "embalagem": "18 L",
     "rendimento": ""
   },
   {
     "codigo": "4121",
     "produto": "TINTA ACRIL. 18L [LATA] ECON. MARFIM",
-    "marca": "",
+    "marca": "EXTRACRILL-LEO LAC",
     "embalagem": "18 L",
     "rendimento": ""
   },
   {
     "codigo": "4122",
     "produto": "TINTA ACRIL. 18L [LATA] ECON. PALHA",
-    "marca": "",
+    "marca": "CASA LINDA-EXTRACRILL",
     "embalagem": "18 L",
     "rendimento": ""
   },
   {
     "codigo": "2497",
     "produto": "TINTA ACRIL. 18L [LATA] ECON. PAPEL PICADO",
-    "marca": "",
+    "marca": "EXTRACRILL",
     "embalagem": "18 L",
     "rendimento": ""
   },
   {
     "codigo": "3078",
     "produto": "TINTA ACRIL. 18L [LATA] ECON. PAVAO",
-    "marca": "",
+    "marca": "EXTRACRILL",
     "embalagem": "18 L",
     "rendimento": ""
   },
   {
     "codigo": "4123",
     "produto": "TINTA ACRIL. 18L [LATA] ECON. PEROLA",
-    "marca": "",
+    "marca": "EXTRACRILL-LEO LAC",
     "embalagem": "18 L",
     "rendimento": ""
   },
   {
     "codigo": "2904",
     "produto": "TINTA ACRIL. 18L [LATA] ECON. PESSEGO",
-    "marca": "",
+    "marca": "EXTRACRILL",
     "embalagem": "18 L",
     "rendimento": ""
   },
   {
     "codigo": "4945",
     "produto": "TINTA ACRIL. 18L [LATA] ECON. VALLE",
-    "marca": "",
+    "marca": "EXTRACRIL L",
     "embalagem": "18 L",
     "rendimento": ""
   },
   {
     "codigo": "3124",
     "produto": "TINTA ACRIL. 18L [LATA] ESSENCIAL AREIA [GLASU]",
-    "marca": "Glasu",
+    "marca": "GLASU",
     "embalagem": "18 L",
     "rendimento": ""
   },
   {
     "codigo": "4021",
     "produto": "TINTA ACRIL. 18L [LATA] ESSENCIAL GELO [GLASU]",
-    "marca": "Glasu",
+    "marca": "GLASU",
     "embalagem": "18 L",
     "rendimento": ""
   },
   {
     "codigo": "4022",
     "produto": "TINTA ACRIL. 18L [LATA] ESSENCIAL PALHA [GLASU]",
-    "marca": "Glasu",
+    "marca": "GLASU",
     "embalagem": "18 L",
     "rendimento": ""
   },
   {
     "codigo": "4154",
     "produto": "TINTA ACRIL. 18L [LATA] STAND [GLASUMAX] SOBENCOM.",
-    "marca": "Glasu",
+    "marca": "GLASU",
     "embalagem": "18 L",
     "rendimento": ""
   },
@@ -880,203 +824,203 @@
   {
     "codigo": "2772",
     "produto": "TINTA ACRIL. 18L [LATA] STAND. BRANCO NEVE",
-    "marca": "",
+    "marca": "CASA LINDA-EXTRACRILL",
     "embalagem": "18 L",
     "rendimento": ""
   },
   {
     "codigo": "4932",
     "produto": "TINTA ACRIL. 18L [LATA] STAND. CAMURCA",
-    "marca": "",
+    "marca": "EXTRACRILL",
     "embalagem": "18 L",
     "rendimento": ""
   },
   {
     "codigo": "4933",
     "produto": "TINTA ACRIL. 18L [LATA] STAND. ELEFANTE",
-    "marca": "",
+    "marca": "EXTRACRILL",
     "embalagem": "18 L",
     "rendimento": ""
   },
   {
     "codigo": "1357",
     "produto": "TINTA ACRIL. 20L [BALDE] PREMIUM BR [CORAL MASTER]",
-    "marca": "Coral",
+    "marca": "CORAL",
     "embalagem": "20 L",
     "rendimento": ""
   },
   {
     "codigo": "5023",
     "produto": "TINTA ACRIL. 3.2L STAND.CORES [RENDE M.] SOB ENCOM",
-    "marca": "",
+    "marca": "CORAL",
     "embalagem": "3,2 L",
     "rendimento": ""
   },
   {
     "codigo": "4965",
     "produto": "TINTA ACRIL. 3.6L [BALDE] STAND. BR [CORAL RENDE M",
-    "marca": "Coral",
+    "marca": "CORAL",
     "embalagem": "3,6 L",
     "rendimento": ""
   },
   {
     "codigo": "4649",
     "produto": "TINTA ACRIL. 3.6L ECON. [ALGODAO EGIPCIO]",
-    "marca": "",
+    "marca": "EXTRACRILL",
     "embalagem": "3,6 L",
     "rendimento": ""
   },
   {
     "codigo": "4209",
     "produto": "TINTA ACRIL. 3.6L ECON. [AREIA]",
-    "marca": "",
+    "marca": "EXTRACRILL-LEO LAC",
     "embalagem": "3,6 L",
     "rendimento": ""
   },
   {
     "codigo": "445",
     "produto": "TINTA ACRIL. 3.6L ECON. [BRANCO NEVE]",
-    "marca": "",
+    "marca": "EXTRACRILL-LEO LAC",
     "embalagem": "3,6 L",
     "rendimento": ""
   },
   {
     "codigo": "4580",
     "produto": "TINTA ACRIL. 3.6L ECON. [CAMURCA]",
-    "marca": "",
+    "marca": "EXTRACRILL-LEO LAC",
     "embalagem": "3,6 L",
     "rendimento": ""
   },
   {
     "codigo": "35",
     "produto": "TINTA ACRIL. 3.6L ECON. [CANARIO]",
-    "marca": "",
+    "marca": "EXTRACRILL",
     "embalagem": "3,6 L",
     "rendimento": ""
   },
   {
     "codigo": "4962",
     "produto": "TINTA ACRIL. 3.6L ECON. [CEU]",
-    "marca": "",
+    "marca": "EXTRACRILL",
     "embalagem": "3,6 L",
     "rendimento": ""
   },
   {
     "codigo": "2154",
     "produto": "TINTA ACRIL. 3.6L ECON. [CINZA MEDIO] *%",
-    "marca": "",
+    "marca": "LEO LAC",
     "embalagem": "3,6 L",
     "rendimento": ""
   },
   {
     "codigo": "5050",
     "produto": "TINTA ACRIL. 3.6L ECON. [CROMIO]",
-    "marca": "",
+    "marca": "CASA LINDA",
     "embalagem": "3,6 L",
     "rendimento": ""
   },
   {
     "codigo": "4659",
     "produto": "TINTA ACRIL. 3.6L ECON. [ELEFANTE] #V#PROMO#V#",
-    "marca": "",
+    "marca": "EXTRACRILL-LEO LAC",
     "embalagem": "3,6 L",
     "rendimento": ""
   },
   {
     "codigo": "4115",
     "produto": "TINTA ACRIL. 3.6L ECON. [GELO]",
-    "marca": "",
+    "marca": "EXTRACRILL-LEO LAC",
     "embalagem": "3,6 L",
     "rendimento": ""
   },
   {
     "codigo": "4992",
     "produto": "TINTA ACRIL. 3.6L ECON. [KIWI]",
-    "marca": "",
+    "marca": "EXTRACRILL",
     "embalagem": "3,6 L",
     "rendimento": ""
   },
   {
     "codigo": "4116",
     "produto": "TINTA ACRIL. 3.6L ECON. [MARFIM] *",
-    "marca": "",
+    "marca": "EXTRACRILL-LEO LAC",
     "embalagem": "3,6 L",
     "rendimento": ""
   },
   {
     "codigo": "4117",
     "produto": "TINTA ACRIL. 3.6L ECON. [PALHA]",
-    "marca": "",
+    "marca": "EXTRACRILL-LEO LAC",
     "embalagem": "3,6 L",
     "rendimento": ""
   },
   {
     "codigo": "4255",
     "produto": "TINTA ACRIL. 3.6L ECON. [PAPEL PICADO]",
-    "marca": "",
+    "marca": "EXTRACRILL",
     "embalagem": "3,6 L",
     "rendimento": ""
   },
   {
     "codigo": "5036",
     "produto": "TINTA ACRIL. 3.6L ECON. [PAVAO]",
-    "marca": "",
+    "marca": "EXTRACRILL",
     "embalagem": "3,6 L",
     "rendimento": ""
   },
   {
     "codigo": "4118",
     "produto": "TINTA ACRIL. 3.6L ECON. [PEROLA]",
-    "marca": "",
+    "marca": "LEO LAC",
     "embalagem": "3,6 L",
     "rendimento": ""
   },
   {
     "codigo": "3345",
     "produto": "TINTA ACRIL. 3.6L ECON. [PESSEGO]",
-    "marca": "",
+    "marca": "EXTRACRILL",
     "embalagem": "3,6 L",
     "rendimento": ""
   },
   {
     "codigo": "4944",
     "produto": "TINTA ACRIL. 3.6L ECON. [VALLE]",
-    "marca": "",
+    "marca": "EXTRACRILL",
     "embalagem": "3,6 L",
     "rendimento": ""
   },
   {
     "codigo": "4832",
     "produto": "TINTA ACRIL. 3.6L ESSENCIAL AREIA [GLASU]",
-    "marca": "Glasu",
+    "marca": "GLASU",
     "embalagem": "3,6 L",
     "rendimento": ""
   },
   {
     "codigo": "4833",
     "produto": "TINTA ACRIL. 3.6L ESSENCIAL BRANCO [GLASU]",
-    "marca": "Glasu",
+    "marca": "GLASU",
     "embalagem": "3,6 L",
     "rendimento": ""
   },
   {
     "codigo": "4834",
     "produto": "TINTA ACRIL. 3.6L ESSENCIAL GELO [GLASU]",
-    "marca": "Glasu",
+    "marca": "GLASU",
     "embalagem": "3,6 L",
     "rendimento": ""
   },
   {
     "codigo": "4835",
     "produto": "TINTA ACRIL. 3.6L ESSENCIAL PALHA [GLASU]",
-    "marca": "Glasu",
+    "marca": "GLASU",
     "embalagem": "3,6 L",
     "rendimento": ""
   },
   {
     "codigo": "4963",
     "produto": "TINTA ACRIL. 3.6L PREMIUM BR [CORAL MASTER]",
-    "marca": "Coral",
+    "marca": "CORAL",
     "embalagem": "3,6 L",
     "rendimento": ""
   },
@@ -1090,329 +1034,329 @@
   {
     "codigo": "4964",
     "produto": "TINTA ACRIL. 3.6L STAND. BRANCO [CORAL +RESIST.]",
-    "marca": "Coral",
+    "marca": "CORAL",
     "embalagem": "3,6 L",
     "rendimento": ""
   },
   {
     "codigo": "1068",
     "produto": "TINTA ACRIL. 3.6L STAND. BRANCO [EXTRACRIL/LEOLAC]",
-    "marca": "Leolac",
+    "marca": "EXTRACRILL-LEO LAC",
     "embalagem": "3,6 L",
     "rendimento": ""
   },
   {
     "codigo": "4930",
     "produto": "TINTA ACRIL. 3.6L STAND. CAMURCA",
-    "marca": "",
+    "marca": "EXTRACRILL",
     "embalagem": "3,6 L",
     "rendimento": ""
   },
   {
     "codigo": "4931",
     "produto": "TINTA ACRIL. 3.6L STAND. ELEFANTE",
-    "marca": "",
+    "marca": "EXTRACRILL",
     "embalagem": "3,6 L",
     "rendimento": ""
   },
   {
     "codigo": "4646",
     "produto": "TINTA EMBORRACHADA 04KG [BRANCO NEVE]",
-    "marca": "",
+    "marca": "SARELLY-TECRYL",
     "embalagem": "04 kg",
     "rendimento": ""
   },
   {
     "codigo": "4647",
     "produto": "TINTA EMBORRACHADA 15KG [BRANCO NEVE]",
-    "marca": "",
+    "marca": "SARELLY-EXTRACRILL",
     "embalagem": "15 kg",
     "rendimento": ""
   },
   {
     "codigo": "4488",
     "produto": "TINTA EPOXI BASE AGUA BRANCO 3,6L",
-    "marca": "",
+    "marca": "UNIVERSO",
     "embalagem": "3,6 L",
     "rendimento": ""
   },
   {
     "codigo": "4958",
     "produto": "TINTA GESSO/DRYWALL 18L BRANCO NEVE #V#PROMO#V#",
-    "marca": "",
+    "marca": "EXTRACRILL",
     "embalagem": "18 L",
     "rendimento": ""
   },
   {
     "codigo": "4957",
     "produto": "TINTA GESSO/DRYWALL 3,6L BRANCO NEVE",
-    "marca": "",
+    "marca": "EXTRACRILL",
     "embalagem": "3,6 L",
     "rendimento": ""
   },
   {
     "codigo": "4440",
     "produto": "TINTA IMPERMEAVEL 18KG CORAL VEDBEM",
-    "marca": "Coral",
+    "marca": "CORAL",
     "embalagem": "18 kg",
     "rendimento": ""
   },
   {
     "codigo": "4161",
     "produto": "TINTA LATEX 15L [BALDE] CORALAR BRANCO [CORAL]",
-    "marca": "Coral",
+    "marca": "CORAL",
     "embalagem": "15 L",
     "rendimento": ""
   },
   {
     "codigo": "4907",
     "produto": "TINTA LATEX 18L [LATA] CORALAR AREIA [CORAL]",
-    "marca": "Coral",
+    "marca": "CORAL",
     "embalagem": "18 L",
     "rendimento": ""
   },
   {
     "codigo": "4909",
     "produto": "TINTA LATEX 18L [LATA] CORALAR GELO [CORAL]",
-    "marca": "Coral",
+    "marca": "CORAL",
     "embalagem": "18 L",
     "rendimento": ""
   },
   {
     "codigo": "4415",
     "produto": "TINTA LATEX 18L [LATA] CORALAR NEBLINA [CORAL]",
-    "marca": "Coral",
+    "marca": "CORAL",
     "embalagem": "18 L",
     "rendimento": ""
   },
   {
     "codigo": "4908",
     "produto": "TINTA LATEX 18L [LATA] CORALAR PALHA [CORAL]",
-    "marca": "Coral",
+    "marca": "CORAL",
     "embalagem": "18 L",
     "rendimento": ""
   },
   {
     "codigo": "4911",
     "produto": "TINTA LATEX 3.6L CORALAR AREIA [CORAL]",
-    "marca": "Coral",
+    "marca": "CORAL",
     "embalagem": "3,6 L",
     "rendimento": ""
   },
   {
     "codigo": "4910",
     "produto": "TINTA LATEX 3.6L CORALAR BRANCO [CORAL]",
-    "marca": "Coral",
+    "marca": "CORAL",
     "embalagem": "3,6 L",
     "rendimento": ""
   },
   {
     "codigo": "4913",
     "produto": "TINTA LATEX 3.6L CORALAR GELO [CORAL]",
-    "marca": "Coral",
+    "marca": "CORAL",
     "embalagem": "3,6 L",
     "rendimento": ""
   },
   {
     "codigo": "4912",
     "produto": "TINTA LATEX 3.6L CORALAR NEBLINA [CORAL]",
-    "marca": "Coral",
+    "marca": "CORAL",
     "embalagem": "3,6 L",
     "rendimento": ""
   },
   {
     "codigo": "4446",
     "produto": "TINTA LAVAVEL 18L [LT] PREMIUM SUBLIME BRANCA",
-    "marca": "",
+    "marca": "EXTRACRILL",
     "embalagem": "18 L",
     "rendimento": ""
   },
   {
     "codigo": "4447",
     "produto": "TINTA LAVAVEL 3.6L PREMIUM SUBLIME BRANCA",
-    "marca": "",
+    "marca": "EXTRACRILL-ELIT",
     "embalagem": "3,6 L",
     "rendimento": ""
   },
   {
     "codigo": "2519",
     "produto": "TINTA PISO 18LTS CINZA ESCURO",
-    "marca": "",
+    "marca": "EXTRACRILL",
     "embalagem": "18 L",
     "rendimento": ""
   },
   {
     "codigo": "4279",
     "produto": "TINTA PISO 18LTS CORES EUCATEX [SOB EMCOMENDA]",
-    "marca": "Eucatex",
+    "marca": "EUCATEX",
     "embalagem": "18 L",
     "rendimento": ""
   },
   {
     "codigo": "2518",
     "produto": "TINTA PISO 3.6LTS CINZA ESCURO",
-    "marca": "",
+    "marca": "EXTRACRILL-LEO LAC",
     "embalagem": "3,6 L",
     "rendimento": ""
   },
   {
     "codigo": "4961",
     "produto": "TINTA PISO 3.6LTS CORES [SOB ENCOMENDA]",
-    "marca": "",
+    "marca": "CORAL",
     "embalagem": "3,6 L",
     "rendimento": ""
   },
   {
     "codigo": "3525",
     "produto": "TINTA PVA 900ML [BR NEVE] IGUACU",
-    "marca": "Iguaçu",
+    "marca": "IGUAÇU",
     "embalagem": "900 ml",
     "rendimento": ""
   },
   {
     "codigo": "2944",
     "produto": "TINTA PVA INTERNA 14LT [BR NEVE] BARRICA",
-    "marca": "",
+    "marca": "SARELLY",
     "embalagem": "14 L",
     "rendimento": ""
   },
   {
     "codigo": "692",
     "produto": "TINTA PVA VINIL 3.600LT [BR NEVE] SARELLY/PROF.",
-    "marca": "Sarely",
+    "marca": "SARELLY-TEXTURA RIO",
     "embalagem": "3,600 L",
     "rendimento": ""
   },
   {
     "codigo": "4914",
     "produto": "VERNIZ AGUA 0225ML INCOLOR [SPARLACK]",
-    "marca": "Sparlack",
+    "marca": "SPARLACK",
     "embalagem": "0225 ml",
     "rendimento": ""
   },
   {
     "codigo": "4915",
     "produto": "VERNIZ AGUA 0900ML INCOLOR MARITIMO [SPARLACK]",
-    "marca": "Sparlack",
+    "marca": "SPARLACK",
     "embalagem": "0900 ml",
     "rendimento": ""
   },
   {
     "codigo": "2934",
     "produto": "VERNIZ SOLV. 0225ML IMBUIA",
-    "marca": "",
+    "marca": "EXTRACRILL-UNIVERSO",
     "embalagem": "0225 ml",
     "rendimento": ""
   },
   {
     "codigo": "926",
     "produto": "VERNIZ SOLV. 0225ML INCOLOR",
-    "marca": "",
+    "marca": "EXTRACRILL-UNIVERSO",
     "embalagem": "0225 ml",
     "rendimento": ""
   },
   {
     "codigo": "531",
     "produto": "VERNIZ SOLV. 0225ML MOGNO",
-    "marca": "",
+    "marca": "UNIVERSO",
     "embalagem": "0225 ml",
     "rendimento": ""
   },
   {
     "codigo": "927",
     "produto": "VERNIZ SOLV. 0750ML INCOLOR/MARITIMO",
-    "marca": "",
+    "marca": "SAYERLACK-SOLVBRAX",
     "embalagem": "0750 ml",
     "rendimento": ""
   },
   {
     "codigo": "2668",
     "produto": "VERNIZ SOLV. 0900ML CANELA",
-    "marca": "",
+    "marca": "RESICOLOR",
     "embalagem": "0900 ml",
     "rendimento": ""
   },
   {
     "codigo": "2908",
     "produto": "VERNIZ SOLV. 0900ML CASTANHO",
-    "marca": "",
+    "marca": "RESICOLOR",
     "embalagem": "0900 ml",
     "rendimento": ""
   },
   {
     "codigo": "4023",
     "produto": "VERNIZ SOLV. 0900ML CEREJEIRA *",
-    "marca": "",
+    "marca": "EXTRACRILL-SOLVBRAX",
     "embalagem": "0900 ml",
     "rendimento": ""
   },
   {
     "codigo": "2575",
     "produto": "VERNIZ SOLV. 0900ML IMBUIA",
-    "marca": "",
+    "marca": "EXTRACRILL-SOLVBRAX",
     "embalagem": "0900 ml",
     "rendimento": ""
   },
   {
     "codigo": "3909",
     "produto": "VERNIZ SOLV. 0900ML IPE *%",
-    "marca": "",
+    "marca": "SOLVBRAX",
     "embalagem": "0900 ml",
     "rendimento": ""
   },
   {
     "codigo": "928",
     "produto": "VERNIZ SOLV. 0900ML MOGNO",
-    "marca": "",
+    "marca": "EXTRACRILL-SOLVBRAX",
     "embalagem": "0900 ml",
     "rendimento": ""
   },
   {
     "codigo": "2040",
     "produto": "VERNIZ SOLV. 0900ML NOGUEIRA",
-    "marca": "",
+    "marca": "RESICOLOR",
     "embalagem": "0900 ml",
     "rendimento": ""
   },
   {
     "codigo": "1971",
     "produto": "VERNIZ SOLV. 3000ML INCOLOR/MARITIMO",
-    "marca": "",
+    "marca": "SAYERLACK-SOLVBRAX",
     "embalagem": "3000 ml",
     "rendimento": ""
   },
   {
     "codigo": "4567",
     "produto": "VERNIZ SOLV. 3600ML CASTANHO",
-    "marca": "",
+    "marca": "RESICOLOR",
     "embalagem": "3600 ml",
     "rendimento": ""
   },
   {
     "codigo": "4124",
     "produto": "VERNIZ SOLV. 3600ML CEREJEIRA !",
-    "marca": "",
+    "marca": "EXTRACRILL",
     "embalagem": "3600 ml",
     "rendimento": ""
   },
   {
     "codigo": "2030",
     "produto": "VERNIZ SOLV. 3600ML IMBUIA",
-    "marca": "",
+    "marca": "EXTRACRILL-SOLVBRAX",
     "embalagem": "3600 ml",
     "rendimento": ""
   },
   {
     "codigo": "4125",
     "produto": "VERNIZ SOLV. 3600ML IPE",
-    "marca": "",
+    "marca": "EXTRACRILL-SOLVBRAX",
     "embalagem": "3600 ml",
     "rendimento": ""
   },
   {
     "codigo": "643",
     "produto": "VERNIZ SOLV. 3600ML MOGNO",
-    "marca": "",
+    "marca": "EXTRACRILL-RESICOLOR",
     "embalagem": "3600 ml",
     "rendimento": ""
   }
